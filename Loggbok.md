@@ -1,1 +1,0 @@
-Idag funkar bollen men inte racket.
