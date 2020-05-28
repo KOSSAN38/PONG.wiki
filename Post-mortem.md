@@ -1,0 +1,7 @@
+## Post mortem
+
+### Inledning
+För att förklara enkelt så har jag gjort en kopia av pong, det gamla spelet som man styr två stycken rackets och skjuta en boll fram och tillbaka, sedan om man missar bollen och den träffar väggen bakom racket så får man poäng. Inspirationen bakom detta var att jag ville börja med att göra ett väldigt simpelt spel som skulle också vara enkelt att göra, eftersom att just nu är jag inte så bra på att programmera eftersom att jag har inte lagt tillräckligt mycket tid i att göra det. 
+
+### Bakgrund
+Tekniken jag använde mig mest av var att kolla vad andra hade skrivit först och sedan försöka förstå vad de har skrivit samt hur det skulle fungera i mitt program eftersom att jag inte har kunskapen än för att lösa alla problem som kommer upp i mitt projekt. Planeringen min har varit ganska vag och dålig och det är inte bra, men jag hade alltid en grundtanke i huvudet på att det skulle innehålla de typiska sakerna, som att bollen ska röra sig diagonalt, att den ska studsa på övre och undre väggen och sedan att bollen ska komma tillbaka till samma plats den var tidigare när den rör antingen den vänstra eller högra väggen. Sedan att ha ett poängsystem som fungerar när bollen rör antingen den vänstra väggen eller högra väggen. Och till sist att ha fungerande rackets som man kunde röra med hjälp av 4 knappar för att köra med två spelare. 
